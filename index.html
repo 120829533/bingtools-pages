@@ -1,1 +1,59 @@
-<!DOCTYPE html><html><body><h1>bingtools pages</h1></body></html>
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>冰橘 1.0.0 (1000000) 下载</title>
+<style>
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  body {
+    margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+    font-family: -apple-system, "HarmonyOS Sans", "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: linear-gradient(160deg, #ffb457 0%, #ff8a3d 45%, #f26f2e 100%);
+    color: #1f1300; padding: 24px;
+  }
+  .card {
+    width: 100%; max-width: 380px; background: rgba(255,255,255,.94);
+    border-radius: 24px; padding: 28px 22px 22px; text-align: center;
+    box-shadow: 0 18px 48px rgba(120, 60, 0, .28);
+  }
+  .logo { width: 88px; height: 88px; border-radius: 24px; object-fit: cover; display: block; margin: 0 auto 14px; }
+  h1 { font-size: 20px; margin: 0 0 4px; }
+  .ver { font-size: 13px; color: #8a6234; margin-bottom: 18px; }
+  .notes {
+    font-size: 13px; line-height: 1.6; color: #5c4527; background: #fff6ea;
+    border-radius: 12px; padding: 12px; margin: 0 0 16px; text-align: left; white-space: pre-wrap;
+  }
+  .btn {
+    display: block; width: 100%; border: 0; border-radius: 999px; padding: 16px;
+    font-size: 17px; font-weight: 600; color: #fff; cursor: pointer;
+    background: linear-gradient(135deg, #ff8a3d, #f2601f);
+    box-shadow: 0 10px 24px rgba(242, 96, 31, .38);
+  }
+  .btn:active { transform: translateY(1px); }
+  .hint { font-size: 12px; line-height: 1.7; color: #8a7355; margin-top: 16px; text-align: left; }
+  .hint b { color: #6b4f2a; }
+  .alt { display: block; margin-top: 14px; font-size: 13px; color: #a8672f; }
+</style>
+</head>
+<body>
+  <div class="card">
+    <img class="logo" src="icon-large.png" alt="冰橘">
+    <h1>冰橘</h1>
+    <div class="ver">版本 1.0.0 (1000000) · 1.65 MB</div>
+    <p class="notes">首个指定设备发布测试包</p>
+    <button class="btn" id="install">安装 / 更新</button>
+    <div class="hint">
+      <b>请务必用「华为浏览器」打开本页</b>，点击上方按钮后按系统提示安装。<br>
+      其他浏览器可能无法拉起安装流程。
+    </div>
+    <a class="alt" href="https://120829533.github.io/bingtools-pages/bingtools-1.0.0-1000000.hap">下载遇到问题？直接下载安装包</a>
+  </div>
+<script>
+  var DEEPLINK = "store://enterprise/manifest?url=https%3A%2F%2F120829533.github.io%2Fbingtools-pages%2Fmanifest.json5";
+  document.getElementById('install').addEventListener('click', function () {
+    window.location.href = DEEPLINK;
+  });
+</script>
+</body>
+</html>
