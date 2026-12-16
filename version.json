@@ -6,8 +6,8 @@
     "deeplink":  "store://enterprise/manifest?url=https%3A%2F%2Fgithub.com%2F120829533%2Fbingtools-pages%2Freleases%2Fdownload%2Fv1.0.0%2Fmanifest.json5",
     "manifestUrl":  "https://github.com/120829533/bingtools-pages/releases/download/v1.0.0/manifest.json5",
     "packageUrl":  "https://github.com/120829533/bingtools-pages/releases/download/v1.0.0/bingtools-1.0.0-1000000.hap",
-    "notes":  "首个指定设备发布测试包",
-    "size":  1725992,
-    "sha256":  "7f515a33b1d9b3d23185210baf55d3c55685bc518013b5bbd9ae33f8c816031c",
-    "publishedAt":  "2026-12-16 10:17:11"
+    "notes":  "",
+    "size":  3592158,
+    "sha256":  "6716feb80f2f8d86285f958e3f49aed74a8e73dfe98f4426ec795b437d501476",
+    "publishedAt":  "2026-12-16 12:11:06"
 }
